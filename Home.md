@@ -1,7 +1,8 @@
 # Requirements
 
 The package supports php version >= 7.1
-Test with 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2 and 8.3
+
+Tested with 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2 and 8.3
 
 # Installation
 
