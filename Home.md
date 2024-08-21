@@ -5,8 +5,9 @@ Test with 7.1, 7.2, 7.3, 7.4, 8.0, 8.1, 8.2 and 8.3
 
 # Installation
 
+```bash
 $ composer require stoufa06/php-garmin-connect-api
-
+```
 # Test
 
 To test the package :
