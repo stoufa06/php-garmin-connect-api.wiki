@@ -11,6 +11,7 @@ $ composer require stoufa06/php-garmin-connect-api
 
 To test the package :
 
+```bash
 # Clone the repository
 $ git clone git@github.com:stoufa06/php-garmin-connect-api.git 
 
@@ -36,5 +37,5 @@ $ nano .env
 > GARMIN_CALLBACK_URI=http://localhost:8080/
 
 $ docker-compose up -d
-
+```
 Open in browser : http://localhost:8080/
